@@ -1,0 +1,9 @@
+version: 1
+name: reboottoloader
+description: "Add a script to restart to QR, making it easy to access QR with not have a screen and keyboard."
+# system: true
+all:
+  install-script: "install.sh"
+  copy: "all"
+available-for:
+  "x86_64":

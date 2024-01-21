@@ -1,0 +1,9 @@
+version: 1
+name: misc
+description: "Miscellaneous functions.(a collection of some minor modifications.)"
+system: true
+all:
+  install-script: "install.sh"
+  copy: "all"
+available-for:
+  "x86_64":

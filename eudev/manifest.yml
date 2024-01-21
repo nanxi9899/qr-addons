@@ -1,0 +1,9 @@
+version: 1
+name: eudev
+description: "eudev + kmod will assist with auto module loading"
+system: true
+all:
+  install-script: "install.sh"
+  copy: "all"
+available-for:
+  "x86_64":

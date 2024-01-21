@@ -1,0 +1,8 @@
+version: 1
+name: dbgutils
+description: "Binaries to facilitate debug in the junior mode"
+all:
+  install-script: "install.sh"
+  copy: "all"
+available-for:
+  "x86_64":
